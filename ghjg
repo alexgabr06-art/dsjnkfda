@@ -1,0 +1,169 @@
+<!-- Email Marketing - Template inspirado na imagem + paleta Mosele -->
+<!doctype html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Novidades em Maquiagem</title>
+<style>
+  /* Reset básico */
+  body { margin:0; padding:0; -webkit-text-size-adjust:100%; background-color:#f6f7fb; }
+  table { border-collapse:collapse; }
+  img { display:block; border:0; outline:none; text-decoration:none; max-width:100%; height:auto; }
+  a { color:inherit; text-decoration:none; }
+  /* Estilos responsivos */
+  @media only screen and (max-width:600px) {
+    .container { width:100% !important; padding:0 12px !important; }
+    .stack { display:block !important; width:100% !important; }
+    .hide-mobile { display:none !important; }
+    .hero-img { height:auto !important; }
+  }
+</style>
+</head>
+<body style="font-family: 'Helvetica Neue', Arial, sans-serif; color:#222; background:#f6f7fb;">
+
+<!-- main wrapper -->
+<table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+  <tr>
+    <td align="center" style="padding:28px 12px;">
+      <!-- container -->
+      <table width="700" cellpadding="0" cellspacing="0" role="presentation" class="container" style="width:700px; max-width:700px; background:#ffffff; border-radius:8px; overflow:hidden;">
+        <!-- Header -->
+        <tr>
+          <td style="padding:20px 28px; background: linear-gradient(90deg,#589aca 0%, #00558c 100%); color:#fff;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td style="vertical-align:middle;">
+                  <h1 style="margin:0; font-size:20px; font-weight:700; letter-spacing:0.2px;">Mosele • Novidades em Make</h1>
+                </td>
+                <td align="right" style="vertical-align:middle;">
+                  <a href="#" style="color:#ecfaff; font-size:13px; opacity:0.95;">Ver no navegador</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- HERO / mapa full-width -->
+        <tr>
+          <td style="padding:0; background:#ffffff;">
+            <!-- aqui vai a imagem do 'mapa' que ocupa toda a seção -->
+            <img class="hero-img" src="https://via.placeholder.com/1920x420.png?text=MAPA+OU+BANNER+GRANDE" alt="Mapa / Banner" style="width:100%; height:auto; display:block;">
+          </td>
+        </tr>
+
+        <!-- Section: título + intro -->
+        <tr>
+          <td style="padding:28px;">
+            <h2 style="margin:0 0 8px 0; color:#00558c; font-size:22px;">Novidades quentíssimas no mundo das makes ✨</h2>
+            <p style="margin:0; color:#5f6a69; line-height:1.5;">
+              Selecionamos lançamentos, dicas de aplicação e combos imperdíveis pra você arrasar. Dá uma olhada nas seções abaixo — foi tudo pensado pra destacar produtos e facilitar a compra.
+            </p>
+          </td>
+        </tr>
+
+        <!-- Two-column section: destaque produto + CTA -->
+        <tr>
+          <td style="padding:0 28px 20px 28px;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td width="48%" valign="top" class="stack" style="padding-right:12px;">
+                  <img src="https://via.placeholder.com/600x420.png?text=PRODUTO+DESTAQUE" alt="Produto Destaque" style="border-radius:8px;">
+                </td>
+                <td width="52%" valign="top" class="stack" style="padding-left:12px;">
+                  <h3 style="margin:0 0 8px 0; color:#516420;">Paleta nova: cores versáteis</h3>
+                  <p style="margin:0 0 12px 0; color:#5f6a69; line-height:1.5;">
+                    A paleta "Glow All Day" chegou com tons que combinam com todo estilo — do look natural ao mais dramático. Textura pigmentada e fácil de esfumar.
+                  </p>
+                  <table cellpadding="0" cellspacing="0" role="presentation" style="margin-top:8px;">
+                    <tr>
+                      <td style="background:#00558c; border-radius:6px; padding:12px 18px; text-align:center;">
+                        <a href="#" style="color:#ecfaff; font-weight:700; display:inline-block;">Conhecer coleção</a>
+                      </td>
+                      <td style="width:10px;"></td>
+                      <td style="background:#ecfaff; border-radius:6px; padding:12px 14px; text-align:center; border:1px solid #e0e6ea;">
+                        <a href="#" style="color:#00558c; font-weight:700; display:inline-block;">Ver oferta</a>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Section: grid de produtos (3) -->
+        <tr>
+          <td style="padding:0 28px 28px 28px;">
+            <table width="100%" role="presentation" style="text-align:center;">
+              <tr>
+                <td style="padding:10px;">
+                  <img src="https://via.placeholder.com/300x220.png?text=PROD1" alt="Produto 1" style="border-radius:8px;">
+                  <p style="margin:8px 0 4px 0; font-weight:700; color:#00558c;">Batom Matte</p>
+                  <p style="margin:0; color:#5f6a69; font-size:13px;">Acabamento aveludado</p>
+                </td>
+                <td style="padding:10px;">
+                  <img src="https://via.placeholder.com/300x220.png?text=PROD2" alt="Produto 2" style="border-radius:8px;">
+                  <p style="margin:8px 0 4px 0; font-weight:700; color:#00558c;">Iluminador</p>
+                  <p style="margin:0; color:#5f6a69; font-size:13px;">Glow natural</p>
+                </td>
+                <td style="padding:10px;">
+                  <img src="https://via.placeholder.com/300x220.png?text=PROD3" alt="Produto 3" style="border-radius:8px;">
+                  <p style="margin:8px 0 4px 0; font-weight:700; color:#00558c;">Paleta Versátil</p>
+                  <p style="margin:0; color:#5f6a69; font-size:13px;">Tons curinga</p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Section: CTA grande -->
+        <tr>
+          <td align="center" style="padding:0 28px 28px 28px;">
+            <table role="presentation">
+              <tr>
+                <td style="background: #589aca; padding:14px 28px; border-radius:8px;">
+                  <a href="#" style="color:#fff; font-weight:800; letter-spacing:0.3px;">Ver todas as novidades</a>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+        <!-- Footer with small links -->
+        <tr>
+          <td style="padding:18px 28px; background:#f3f6f8; color:#5f6a69; font-size:13px;">
+            <table width="100%" role="presentation">
+              <tr>
+                <td style="vertical-align:top;">
+                  <p style="margin:0 0 8px 0;"><strong>Mosele</strong> • Maquiagens & Acessórios</p>
+                  <p style="margin:0 0 8px 0;">Tem dúvidas? Responde esse e-mail ou fala com a gente no Instagram.</p>
+                </td>
+                <td align="right" style="vertical-align:top;">
+                  <p style="margin:0 0 8px 0;">Siga a gente</p>
+                  <p style="margin:0;">
+                    <a href="#" style="margin-right:8px;">Facebook</a>
+                    <a href="#" style="margin-right:8px;">Instagram</a>
+                    <a href="#">Pinterest</a>
+                  </p>
+                </td>
+              </tr>
+              <tr>
+                <td colspan="2" style="padding-top:12px; color:#9aa3a8; font-size:12px;">
+                  <p style="margin:0;">
+                    Você está recebendo esse e-mail porque se inscreveu em nossas novidades. <a href="{{UNSUBSCRIBE_URL}}" style="color:#00558c;">Cancelar inscrição</a> • <a href="{{VIEW_IN_BROWSER}}" style="color:#00558c;">Ver no navegador</a>
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </td>
+        </tr>
+
+      </table>
+      <!-- /container -->
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>
